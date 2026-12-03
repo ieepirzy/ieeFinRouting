@@ -41,3 +41,9 @@ Dockerfile*
 # OS
 .DS_Store
 Thumbs.db
+
+# Other non-build files
+tests/
+node_modules/
+*.md
+LICENSE
